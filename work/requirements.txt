@@ -1,0 +1,18 @@
+# 生产环境依赖
+# GUI和图像处理
+Pillow>=8.0.0
+
+# OCR文字识别
+pytesseract>=0.3.8
+
+# 截图功能
+pyautogui>=0.9.50
+
+# Windows系统集成
+pywin32>=227
+
+# 全局快捷键
+keyboard>=0.13.5
+
+# 系统信息
+psutil>=5.8.0
