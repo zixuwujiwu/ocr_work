@@ -45,6 +45,7 @@ ehthumbs.db
 Thumbs.db
 
 # Project specific
+logs/
 *.log
 *.pid
 *.lock
@@ -58,8 +59,31 @@ app.log
 temp/
 tmp/
 
-# Test files
-test_*.py
-debug_*.py
-fix_*.py
-check_*.py
+# Screenshots and OCR results (项目特定)
+screenshots/
+ocr_results/
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tiff
+
+# PyInstaller
+*.spec.bak
+build/
+dist/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# Pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
